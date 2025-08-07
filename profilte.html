@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amrita R. B. - Frontend Developer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+    .floating-icons span {
+      animation: float 4s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-800">
+  <!-- Hero Section -->
+  <section class="min-h-screen flex flex-col items-center justify-center text-center px-6 relative overflow-hidden">
+    <div class="floating-icons absolute top-0 left-0 w-full h-full -z-10 flex justify-around opacity-10 text-6xl pointer-events-none">
+      <span>🌐</span>
+      <span>🎨</span>
+      <span>💻</span>
+      <span>📱</span>
+    </div>
+    <h1 class="text-4xl sm:text-6xl font-bold text-blue-600 mb-4">Amrita R. B.</h1>
+    <p class="text-xl sm:text-2xl text-gray-700 mb-6">Frontend Developer | UI/UX Learner</p>
+    <p class="max-w-xl text-gray-500 mb-8">"I design smooth, responsive, and beautiful web interfaces that speak for themselves."</p>
+    <div class="flex flex-wrap gap-4 justify-center">
+      <a href="#skills" class="bg-blue-500 text-white px-5 py-2 rounded-full hover:bg-blue-600 transition">View Skills</a>
+      <a href="#contact" class="border border-blue-500 text-blue-500 px-5 py-2 rounded-full hover:bg-blue-100 transition">Let’s Connect</a>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-20 bg-gray-100 px-6">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold text-gray-800 mb-6">Skills & Tools</h2>
+      <div class="flex flex-wrap justify-center gap-4">
+        <span class="bg-white px-4 py-2 rounded-full shadow">HTML</span>
+        <span class="bg-white px-4 py-2 rounded-full shadow">TailwindCSS</span>
+        <span class="bg-white px-4 py-2 rounded-full shadow">JavaScript</span>
+        <span class="bg-white px-4 py-2 rounded-full shadow">CSS</span>
+        <span class="bg-white px-4 py-2 rounded-full shadow">Git</span>
+        <span class="bg-white px-4 py-2 rounded-full shadow">VS Code</span>
+        <span class="bg-white px-4 py-2 rounded-full shadow">Responsive Design</span>
+        <span class="bg-white px-4 py-2 rounded-full shadow">Figma</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Practice Projects Section -->
+  <section id="projects" class="py-20 px-6">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold text-gray-800 mb-6">Practice UI Projects</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-white shadow rounded-lg p-6">
+          <h3 class="text-xl font-semibold mb-2">Landing Page Clone</h3>
+          <p class="text-gray-600 text-sm mb-2">A responsive clone of a modern landing page using TailwindCSS.</p>
+          <span class="text-xs text-blue-500">#HTML #TailwindCSS</span>
+        </div>
+        <div class="bg-white shadow rounded-lg p-6">
+          <h3 class="text-xl font-semibold mb-2">Login Form UI</h3>
+          <p class="text-gray-600 text-sm mb-2">A clean and accessible login/signup form with focus states and animations.</p>
+          <span class="text-xs text-blue-500">#HTML #CSS #UX</span>
+        </div>
+        <div class="bg-white shadow rounded-lg p-6">
+          <h3 class="text-xl font-semibold mb-2">Blog Card Layout</h3>
+          <p class="text-gray-600 text-sm mb-2">Stylish card layout for blogs with hover interactions.</p>
+          <span class="text-xs text-blue-500">#Flexbox #CSS #Responsive</span>
+        </div>
+        <div class="bg-white shadow rounded-lg p-6">
+          <h3 class="text-xl font-semibold mb-2">Dark Mode Toggle</h3>
+          <p class="text-gray-600 text-sm mb-2">A simple theme toggle switch using JavaScript and Tailwind.</p>
+          <span class="text-xs text-blue-500">#JavaScript #TailwindCSS</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section class="py-20 bg-blue-50 px-6 text-center">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-3xl font-bold text-blue-700 mb-4">About Me</h2>
+      <p class="text-gray-700">I'm a frontend developer with a strong interest in clean UI, modern web standards, and smooth responsive layouts. I love bringing designs to life and am constantly learning better ways to improve the user experience. I’m currently building small projects to strengthen my frontend skills and prepare for future roles in the industry.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 px-6">
+    <div class="max-w-md mx-auto text-center">
+      <h2 class="text-3xl font-bold text-gray-800 mb-6">Let's Connect</h2>
+      <p class="text-gray-600 mb-4">Email: <a href="mailto:amritarajesh17@gmail.com" class="text-blue-500 hover:underline">amritarajesh17@gmail.com</a></p>
+      <p class="text-gray-600 mb-4">GitHub: <a href="https://github.com/AmritaRajesh" class="text-blue-500 hover:underline">AmritaRajesh</a></p>
+      <p class="text-gray-600 mb-4">LinkedIn: <a href="https://linkedin.com/in/amritarajesh" class="text-blue-500 hover:underline">amritarajesh</a></p>
+      <p class="text-gray-500 text-sm mt-6">Open to internships and collaborations ✨</p>
+    </div>
+  </section>
+
+  <footer class="text-center py-6 bg-gray-100 text-sm text-gray-500">
+    © 2025 Amrita R. B. • Made with HTML, Tailwind & ❤
+  </footer>
+</body>
+</html>
